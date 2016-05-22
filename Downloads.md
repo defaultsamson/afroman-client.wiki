@@ -1,10 +1,10 @@
 # Distributions
 
-## Windows
+## Windows ##
 Download
 
-## Mac / Linux / Other
+## Mac / Linux / Other ##
 Download
 
-## Older Versions
+## Older Versions ##
 Archives
