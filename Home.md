@@ -4,4 +4,4 @@ On April 10th, 2016, Afro man started off as a simple project to create a 2D ren
 
 It is free, open source, and uses only pure Java libraries. Feel free to download one of the working distributions, or take a look at the code if you're curious.
 
-* [Distributions](https://github.com/qwertysam/afroman-client/wiki/Downloads)
+* [Distributions](https://github.com/qwertysam/afroman-client/wiki/Distributions)
