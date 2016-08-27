@@ -21,7 +21,7 @@
 - F12 = Build mode
 
 ### Build Mode ###
-Build mode controls override all Movement and [Actions](https://github.com/qwertysam/afroman-client/wiki/_new#actions) controls
+Build mode controls override all Movement and [Actions](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#actions) controls
 - Q / Z = Previous build mode
 - E / C = Next build mode
 
