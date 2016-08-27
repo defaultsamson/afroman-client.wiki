@@ -1,5 +1,29 @@
-### v0.0.13 ###
+### v0.0.21 ###
+(Unknown)
 
+### v0.0.20 ###
+(Unknown)
+
+### v0.0.19 ###
+(Unknown)
+
+### v0.0.18 ###
+(Unknown)
+
+### v0.0.17 ###
+(Unknown)
+
+### v0.0.16 ###
+(Unknown)
+
+### v0.0.15 ###
++ Added grainy lighting filter
+
+### v0.0.14 ###
++ Began distribution of exe files
+
+### v0.0.13 ###
+(unknown)
 
 ### v0.0.12 ###
 (Unknown)
