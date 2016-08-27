@@ -44,25 +44,79 @@
 ### v0.0.28 (2016.6.3) ###
 + Added grid to tile placement in Build Mode
 + Entities no longer have a set width and height
-
+- Loggers now manage all output
+- Fixed bug where player can't host server when they have previously
+joined one.
+- A DynamicThread now must belong to a ThreadGroup.
+- Added an ALogger for every DynamicThread.
+- GuiScreens now can only act upon one button at a time. This means that
+if there are multiple buttons that overlap each other, only the top-most
+one can be interacted with.
 
 ### v0.0.27 (2016.5.27) ###
-(Unknown)
+Client Socket Sender and Receiver now use different threads 
+- Assets are now disposable.
+- Buttons now make sound.
 
 ### v0.0.26 (2016.5.23) ###
-(Unknown)
++ Added Basic Audio API
 
-### v0.0.25 ###
-(Unknown)
+### v0.0.25 (2016.5.22.2) ###
++ now built with JDK 6
 
-### v0.0.24 ###
-(Unknown)
+### v0.0.24 (2016.5.22.1) ###
+- Added names to the threads so they are distinguishable.
+- GuiLobby now shows the host their LAN IPv4 address so that they can
+easily share it with other local players without needing to go to the
+Terminal.
+- Added a quit button to the menu screen.
+- The ClientSocketPacketPusher now actually starts up.
 
-### v0.0.23 ###
-(Unknown)
+### v0.0.23 (2016.5.22) ###
++ Added client and server packet pushers
++ Added tile Layers
++ Added build mode PointLights
++ Lighting can now be switches from full on with the new mode, cheap CPU usage mode (Uses bit shifting instead of division), or off.
++ Fixed fullscreen
++ Lighting can now be toggled on the menu screens
++ Optimised lighting
++ Made player animation faster
++ Got rid of black lines inbetween lights
++ Lights now layer properly
++ Players will now stop walking animation when they're stopped
++ Entities are now rendered on top of each other from the farthest away to the closest so that they draw overtop each other properly
++ Buttons and TextFields can now have any width
++ Moved assets back into this project
++ Added CAPS LOCK support
++ You can now press Enter to quickly go through the Join Game or Host Game GUI.
++ Fixed glitch with synchronization
++ Added build mode tooltips
++ Asset cloning now has 2 levels
++ Fixed initialization error
++ GuiLobby no longer has any chance of the player list being updated before the screen exists to be updated.
++ Animated assets no longer get faster the more you place
 
-### v0.0.22 ###
-(Unknown)
+### v0.0.22 (2016.5.15) ###
+NOTE: Some of these may belong to the unknowns, but their version number was undocumented, so it's difficult to tell without deep analysis.
++ Refactored assets engine
++ Overhauled Entities
++ Created smoother transition to in-game
++ Added vignette filter to LightMaps
++ More secure method for checking if the user is hosting the server
++ Added ability to enable and disable packet tracking in the console
++ Merged server into the client application
++ Build Mode hitboxes can now be drawn in any direction
++ Updating player list should be perfect as it only runs one, and throughout an entire tick
++ Generalized threading
++ Added basic level loading
++ Added build mode (F12)
++ Can now export a current level's loadable save data to clipboard (F4)
++ Added mouse input
++ Added console (F10)
++ Generalized inputs into InputType
++ Better drawing of hitboxes
++ Added basic GUIs
+- Removed unused or useless debug
 
 ### v0.0.21 ###
 (Unknown)
