@@ -1,6 +1,6 @@
 # Contents #
-- [Controls](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#controls)
--- [Setting Up A Server](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#setting-up-a-server)
+- [Controls](#controls)
+- [Setting Up A Server](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#setting-up-a-server)
 
 # Controls #
 ### Movement ###
@@ -31,3 +31,7 @@ Build mode controls override all [Movement](https://github.com/qwertysam/afroman
 - SHIFT = Increase move/scroll speed
 
 # Setting Up A Server #
+When starting the game, click "Host" and provide 
+- Your username
+- Server password
+- Server port (default: 2413)
