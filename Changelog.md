@@ -22,22 +22,34 @@
 + Added loading and saving for HitboxTriggers
 + HitboxTriggers can now be removed
 
-### v0.0.30 ###
+### v0.0.30 (2016.7.30) ###
++ Players can now create servers bound to specified ports, as well as connect to servers with specified ports
++ Reworked the host and join GUI
++ The host's Lobby now shows the port
++ Hitboxes and Lights now remove from the top down
++ Audio clips now have more concise try and catch blocks in case of errors
+
+### v0.0.29.1 (2016.7.25) ###
++ Added MP3 support
+
+### v0.0.29 (2016.7.24) ###
++ Fixed bugs with adding/removing PointLights
++ Moved console to external library
++ Optimised packet engine
++ Added basic server-side hitbox events
++ Non-Hard-Coded entity, hitbox, and player collision toggle, as well as audio toggling
++ New, original textures
++ Gave PointLights better hitbox drawing
+
+### v0.0.28 (2016.6.3) ###
++ Added grid to tile placement in Build Mode
++ Entities no longer have a set width and height
+
+
+### v0.0.27 (2016.5.27) ###
 (Unknown)
 
-### v0.0.29.1 ###
-(Unknown)
-
-### v0.0.29 ###
-(Unknown)
-
-### v0.0.28 ###
-(Unknown)
-
-### v0.0.27 ###
-(Unknown)
-
-### v0.0.26 ###
+### v0.0.26 (2016.5.23) ###
 (Unknown)
 
 ### v0.0.25 ###
