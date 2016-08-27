@@ -1,6 +1,6 @@
 # Contents #
 - [Controls](#controls)
-- [Setting Up A Server](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#setting-up-a-server)
+- [Setting Up A Server](#setting-up-a-server)
 
 # Controls #
 ### Movement ###
@@ -25,13 +25,18 @@
 - F12 = Build mode
 
 ### Build Mode ###
-Build mode controls override all [Movement](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#movement) and [Actions](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#actions) controls
+Build mode controls override all [Movement](#movement) and [Actions](#actions) controls
 - Q / Z = Previous build mode
 - E / C = Next build mode
 - SHIFT = Increase move/scroll speed
 
 # Setting Up A Server #
+
 When starting the game, click "Host" and provide 
 - Your username
 - Server password
 - Server port (default: 2413)
+
+Upon entering the pre-game lobby, your computer's LAN IP address will display at the top of the screen. Local players can use to connect to you, so give it to 'em.
+
+If a player is trying to join you from outside your LAN, you need to use [your public IP address](https://www.whatismyip.com/) to connect. Make sure to port forward the port that you used for the server through your [router's options](192.168.1.1).
