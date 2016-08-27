@@ -1,4 +1,4 @@
-# Contents #
+# Table of Contents #
 - [Controls](#controls)
 - [Setting Up A Server](#setting-up-a-server)
 
@@ -39,4 +39,4 @@ When starting the game, click "Host" and provide
 
 Upon entering the pre-game lobby, your computer's LAN IP address will display at the top of the screen. Local players can use to connect to you, so give it to 'em.
 
-If a player is trying to join you from outside your LAN, you need to use [your public IP address](https://www.whatismyip.com/) to connect. Make sure to port forward the port that you used for the server through your [router's options](192.168.1.1).
+If a player is trying to join you from outside your LAN, they need to use [your public IP address](https://www.whatismyip.com/) to connect. Make sure to [port forward the port](http://www.howtogeek.com/66214/how-to-forward-ports-on-your-router/) that you used for the server through your [router's options](http://192.168.1.1/), and have them connect through that.
