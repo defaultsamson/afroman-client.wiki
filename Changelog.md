@@ -1,9 +1,9 @@
-### v0.0.32.1 (2016.8.22) ###
+### v0.0.32.1 (2016.8.22.2) ###
 + Fixed bug where game would crash if fullscreened on a device which doesn't support it
 + When typing, "b" no longer spams, and periods are typable now
 + Fixed where game would by default think that the game isn't focused
 
-### v0.0.32 (2016.8.22) ###
+### v0.0.32 (2016.8.22.1) ###
 + Fixed bugs with placement in build mode
 + Game now hides the mouse when it's not neccesary
 + Game will no longer crash when player disconnects from server
@@ -37,40 +37,34 @@
 + Moved console to external library
 + Optimised packet engine
 + Added basic server-side hitbox events
-+ Non-Hard-Coded entity, hitbox, and player collision toggle, as well as audio toggling
++ Non-hard-coded entity, hitbox, and player collision toggle, as well as audio toggling
 + New, original textures
 + Gave PointLights better hitbox drawing
 
 ### v0.0.28 (2016.6.3) ###
-+ Added grid to tile placement in Build Mode
++ Added grid to tile placement in build mode
 + Entities no longer have a set width and height
-- Loggers now manage all output
-- Fixed bug where player can't host server when they have previously
-joined one.
-- A DynamicThread now must belong to a ThreadGroup.
-- Added an ALogger for every DynamicThread.
-- GuiScreens now can only act upon one button at a time. This means that
-if there are multiple buttons that overlap each other, only the top-most
-one can be interacted with.
++ Loggers now manage all output
++ Fixed bug where player can't host server when they have previously joined one
++ Added an ALogger for every DynamicThread
++ GuiScreens now can only act upon one button at a time
 
 ### v0.0.27 (2016.5.27) ###
-Client Socket Sender and Receiver now use different threads 
-- Assets are now disposable.
-- Buttons now make sound.
++ Client socket sender and receiver now use different threads 
++ Assets are now disposable
++ Buttons now make sound
 
 ### v0.0.26 (2016.5.23) ###
-+ Added Basic Audio API
++ Added basic audio API
 
 ### v0.0.25 (2016.5.22.2) ###
-+ now built with JDK 6
++ Now built with JDK 6
 
 ### v0.0.24 (2016.5.22.1) ###
-- Added names to the threads so they are distinguishable.
-- GuiLobby now shows the host their LAN IPv4 address so that they can
-easily share it with other local players without needing to go to the
-Terminal.
-- Added a quit button to the menu screen.
-- The ClientSocketPacketPusher now actually starts up.
++ Added names to the threads so they are distinguishable
++ GuiLobby now shows the host their LAN IPv4 address
++ Added a quit button to the menu screen
++ The client's packet pushed now starts up
 
 ### v0.0.23 (2016.5.22) ###
 + Added client and server packet pushers
