@@ -1,3 +1,7 @@
+# Contents #
+- [Controls](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#controls)
+-- [Setting Up A Server](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#setting-up-a-server)
+
 # Controls #
 ### Movement ###
 - W / UP ARROW = Move up
@@ -21,17 +25,9 @@
 - F12 = Build mode
 
 ### Build Mode ###
-Build mode controls override all Movement and [Actions](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#actions) controls
+Build mode controls override all [Movement](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#movement) and [Actions](https://github.com/qwertysam/afroman-client/wiki/How-To-Play#actions) controls
 - Q / Z = Previous build mode
 - E / C = Next build mode
+- SHIFT = Increase move/scroll speed
 
-
-## [Downloads](https://github.com/qwertysam/afroman-client/releases) ##
-^ Click the link ^
-
-Compatible with Java 6+
-
-
-
-## [Archives](https://www.dropbox.com/sh/hu3ty7bmtequw8i/AABDAX_C7dgRlxbggxa65cI-a?dl=0) ##
-The archives contain backups of all the available versions, including very old and non-functional versions. Feel free to try them out, but if you're just looking for the latest version, click on the Download link above.
+# Setting Up A Server #
