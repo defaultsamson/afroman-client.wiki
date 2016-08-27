@@ -1,11 +1,26 @@
-### v0.0.32.1 ###
-(Unknown)
+### v0.0.32.1 (2016.8.22) ###
++ Fixed bug where game would crash if fullscreened on a device which doesn't support it
++ When typing, "b" no longer spams, and periods are typable now
++ Fixed where game would by default think that the game isn't focused
 
-### v0.0.32 ###
-(Unknown)
+### v0.0.32 (2016.8.22) ###
++ Fixed bugs with placement in build mode
++ Game now hides the mouse when it's not neccesary
++ Game will no longer crash when player disconnects from server
++ Removed legacy packets
++ Memory usage is now shown in debug info
++ Added some loading log messages
++ Now uses WAV by default, not MP3
++ Triggers now find the player that set them off
++ Triggers can now detect when a player triggers or untriggers a trigger
++ In-game coordinate now display
++ Flashing underscore is less glitchy when backspacing
 
-### v0.0.31 ###
-(Unknown)
+### v0.0.31 (2016.8.1) ###
++ Systematically detects whether the version contains the wav files or the mp3 files and use them accordingly
++ Polished HitboxTrigger Editor
++ Added loading and saving for HitboxTriggers
++ HitboxTriggers can now be removed
 
 ### v0.0.30 ###
 (Unknown)
