@@ -1,3 +1,11 @@
+### 2016.9.1 ###
++ Unified server and client into a single Game class
++ Version now specified by the date of release
++ Improvements to text fields
++ Improved efficiency of build mode
++ Generalised drawing rectangles
++ Fix grid bug in the tile editor
+
 ### v0.0.32.1 (2016.8.22.2) ###
 + Fixed bug where game would crash if fullscreened on a device which doesn't support it
 + When typing, "b" no longer spams, and periods are typable now
