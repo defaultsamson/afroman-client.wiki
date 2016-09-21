@@ -15,14 +15,15 @@
 - X / SPACE = Interact
 
 ### Debug ###
-- F1 = Displays debug hud
-- F2 = Shows in-game objects
-- F3 = Changes lighting mode
-- F4 = Copies level to clipboard
-- F9 = Renders the game when not in focus
-- F10 = Console
+- O + 0 = Build mode
+- O + 1 = Displays debug hud
+- O + 2 = Shows in-game objects
+- O + 3 = Changes lighting mode
+- O + 4 = Copies level to clipboard
+- O + 8 = Renders the game when not in focus
+- O + 9 = Console
 - F11 = Fullscreen
-- F12 = Build mode
+- O + Delete = Exit game
 
 ### Build Mode ###
 Build mode controls override all [Movement](#movement) and [Actions](#actions) controls
