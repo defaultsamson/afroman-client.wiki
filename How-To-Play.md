@@ -22,7 +22,7 @@
 - CTRL + 8 = Renders the game when not in focus
 - CTRL + 9 = Console
 - CTRL + 0 = Build mode
-- CTRL + Delete = Exit game
+- CTRL + SHIFT + Delete = Exit game
 - F11 = Fullscreen
 
 ### Build Mode ###
@@ -43,5 +43,7 @@ Upon entering the pre-game lobby, your computer's LAN IP address will display at
 If in Windows, press **Start + R**, type *cmd* and hit enter. Issue the command *ipconfig*, and look for your *IPv4 Address*.
 
 If in Linux, press **CTRL + ALT + T**, and type *ifconfig*. Look for your *inet addr*.
+
+If in MacOS... *Good luck*
 
 If a player is trying to join you from outside your LAN, they need to use [your public IP address](https://www.whatismyip.com/) to connect. Make sure to [port forward the port](http://www.howtogeek.com/66214/how-to-forward-ports-on-your-router/) that you used for the server through your [router's options](http://www.computerhope.com/issues/ch001200.htm), and have them connect using that.
