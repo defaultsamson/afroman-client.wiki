@@ -1,4 +1,14 @@
 ### 2016.9.1 ###
++ Added Spectator Mode
++ Players can now interact with HitboxTriggers
++ Lamp, wall door, and crab textures
++ Client no longer crashes when IP cannot be resolved 
++ The clipboard can now be pasted into text fields
++ Revised debug controls
++ Options saving
++ Toggleable hitboxes in Build Mode
+
+### 2016.9.1 ###
 + Unified server and client into a single Game class
 + Version now specified by the date of release
 + Improvements to text fields
