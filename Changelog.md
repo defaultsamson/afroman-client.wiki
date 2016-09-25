@@ -1,4 +1,13 @@
-### 2016.9.1 ###
+### 2016.9.24.1 ###
++ Rendering while off-focus is now a saveable option
++ GuiTextFields now absorb the filtered click when clicked on, because they don't have any behaviour for being held
++ GuiScreens no longer use a problematic init() method
++ Optimised Collection.reverse() operations so that they no longer do that
++ Generalised saving and loading of HitboxToggle and HitboxTrigger information
++ An object can no longer be drawn from pointer clicks when in a build mode editor
++ Can now copy and paste HitboxToggle and HitboxTrigger info from their editors
+
+### 2016.9.24 ###
 + Added Spectator Mode
 + Players can now interact with HitboxTriggers
 + Lamp, wall door, and crab textures
