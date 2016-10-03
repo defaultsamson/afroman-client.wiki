@@ -4,6 +4,7 @@ On April 10th, 2016, Afro Man started off as a simple project to create a 2D ren
 
 It is free, open source, and uses pure Java 6 with no third party libraries. Feel free to download one of the working distributions, or take a look at the code if you're curious.
 
+
 As of July 25th, 2016, there is now support for MP3 files using third party libraries to ensure that download sizes remain as small as possible. A separate download has been made for the release with MP3 files so that the pure no-external-library version is still available for download.
 
 ## [Downloads](https://github.com/qwertysam/afroman-client/releases) ##
