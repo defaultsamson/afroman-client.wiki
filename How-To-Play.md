@@ -22,6 +22,7 @@
 - CTRL + 8 = Renders the game when not in focus
 - CTRL + 9 = Console
 - CTRL + 0 = Build mode
+- CTRL + / = Commands (outputs to console)
 - CTRL + SHIFT + Delete = Exit game
 - F11 = Fullscreen
 
