@@ -33,6 +33,8 @@ Build mode controls override all [Movement](#movement) and [Actions](#actions) c
 
 # Setting Up A Server #
 
+### From In-Game ###
+ 
 When starting the game, click "Host" and provide 
 - Your username
 - Server password
@@ -40,10 +42,25 @@ When starting the game, click "Host" and provide
 
 Upon entering the pre-game lobby, your computer's LAN IP address will display at the top of the screen. Local players can use to connect to you, so give it to 'em. If the displayed IP does not work, that means that you need to find your IPv4 address (or inet address).
 
-If in Windows, press **Start + R**, type *cmd* and hit enter. Issue the command *ipconfig*, and look for your *IPv4 Address*.
+### From Command Line ###
 
-If in Linux, press **CTRL + ALT + T**, and type *ifconfig*. Look for your *inet addr*.
+Download the JAR file version of Afro Man, and using either Command Prompt or Terminal `cd` to the JAR directory and, issue the command `java -jar AfroMan.jar -server`.
+
+Type `stop` to stop the server. Go into the generated *options.txt* file and change the desired server variables (SERVER_PORT, SERVER_IP, SERVER_PASSWORD, etc.)
+
+Start the server again, and you're good to go!
+
+### Finding Your IP ###
+
+#### LAN ####
+
+If in Windows, press **Start + R**, type `cmd` and hit enter. Issue the command `ipconfig`, and look for your *IPv4 Address*.
+
+If in Linux, press **CTRL + ALT + T**, and type `ifconfig`. Look for your *inet addr*.
 
 If in MacOS... *Good luck*
 
+#### World-Wide ####
+
 If a player is trying to join you from outside your LAN, they need to use [your public IP address](https://www.whatismyip.com/) to connect. Make sure to [port forward the port](http://www.howtogeek.com/66214/how-to-forward-ports-on-your-router/) that you used for the server through your [router's options](http://www.computerhope.com/issues/ch001200.htm), and have them connect using that.
+
