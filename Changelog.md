@@ -3,7 +3,7 @@
 + Server can now run through command line
 + Added icon buttons
 + Added update system
-+ Added commands (can be run straight through command line, or in-client by pressing (CTRL + /))
++ Added commands (entered through command line, or in-client by pressing (CTRL + /))
 + Tile editor layers now go from bottom to top and not top to bottom
 + Added a dynamic tile layer (Moves tiles behind and in front of entities when needed)
 + Many bug fixes and optimisations
