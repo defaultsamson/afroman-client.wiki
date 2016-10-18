@@ -1,6 +1,7 @@
 # Table of Contents #
 - [Controls](#controls)
 - [Setting Up A Server](#setting-up-a-server)
+- [Commands](#commands)
 
 # Controls #
 ### Movement ###
@@ -17,9 +18,7 @@
 ### Debug ###
 - CTRL + 1 = Displays debug hud
 - CTRL + 2 = Shows in-game objects
-- CTRL + 3 = Changes lighting mode
 - CTRL + 4 = Copies level to clipboard
-- CTRL + 8 = Renders the game when not in focus
 - CTRL + 9 = Console
 - CTRL + 0 = Build mode
 - CTRL + / = Commands (outputs to console)
@@ -65,3 +64,10 @@ If in MacOS... *Good luck*
 
 If a player is trying to join you from outside your LAN, they need to use [your public IP address](https://www.whatismyip.com/) to connect. Make sure to [port forward the port](http://www.howtogeek.com/66214/how-to-forward-ports-on-your-router/) that you used for the server through your [router's options](http://www.computerhope.com/issues/ch001200.htm), and have them connect using that.
 
+# Commands #
+
+You can enter commands using the command line server, or from in-game by pressing `CTRL + /`.
+
+Enter `help` to see which commands can be used.
+
+Enter `help <command>` or `<command> help` to see more info and proper usage.
