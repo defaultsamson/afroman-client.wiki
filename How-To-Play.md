@@ -20,7 +20,7 @@
 - CTRL + 2 = Shows in-game objects
 - CTRL + 4 = Copies level to clipboard
 - CTRL + 9 = Console
-- CTRL + 0 = Build mode
+- CTRL + 0 = Build mode (only active on title screen)
 - CTRL + / = Commands (outputs to console)
 - CTRL + SHIFT + Delete = Exit game
 - F11 = Fullscreen
