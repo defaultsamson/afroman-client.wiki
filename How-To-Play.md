@@ -5,15 +5,15 @@
 
 # Controls #
 ### Movement ###
-- W / UP ARROW = Move up
-- A / LEFT ARROW = Move left
-- S / DOWN ARROW = Move down
-- D / RIGHT ARROW = Move right
+- UP ARROW = Move up
+- LEFT ARROW = Move left
+- DOWN ARROW = Move down
+- RIGHT ARROW = Move right
 
 ### Actions ###
-- Q / Z = Previous item
-- E / C = Next item
-- X / SPACE = Interact
+- A = Previous item
+- D = Next item
+- SPACE = Interact
 
 ### Debug ###
 - CTRL + 1 = Displays debug hud
@@ -27,8 +27,8 @@
 
 ### Build Mode ###
 Build mode controls override all [Movement](#movement) and [Actions](#actions) controls
-- Q / Z = Previous build mode
-- E / C = Next build mode
+- A = Previous build mode
+- D = Next build mode
 - SHIFT = Increase move/scroll speed
 
 # Setting Up A Server #
