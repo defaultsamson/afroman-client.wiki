@@ -10,9 +10,9 @@ As of July 25th, 2016, there is now support for MP3 files using third party libr
 ## [Downloads](https://github.com/qwertysam/afroman-client/releases) ##
 ^ Click the link ^
 
-Compatible with Java 6+
+Compatible with Java 8+
 
-
+Versions 2016.10.5 and earlier are compatible with Java 6+
 
 ## [Archives](https://www.dropbox.com/sh/hu3ty7bmtequw8i/AABDAX_C7dgRlxbggxa65cI-a?dl=0) ##
 The archives contain backups of all the available versions, including very old and non-functional versions. Feel free to try them out, but if you're just looking for the latest version, click on the Download link above.
