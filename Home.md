@@ -2,10 +2,9 @@
 
 On April 10th, 2016, Afro Man started off as a simple project to create a 2D rendering engine from scratch. Interest gathered, and the engine was refined. It was given input controls, lighting, level loading and saving, and multiplayer. The game is still in development, but it is (slowly but surely) becoming something playable and fun!
 
-It is free, open source, and uses pure Java 6 with no third party libraries. Feel free to download one of the working distributions, or take a look at the code if you're curious.
-
-
 As of July 25th, 2016, there is now support for MP3 files using third party libraries to ensure that download sizes remain as small as possible. A separate download has been made for the release with MP3 files so that the pure no-external-library version is still available for download.
+
+As of May 1, 2019, this project has been updated to support Java 8+
 
 ## [Downloads](https://github.com/qwertysam/afroman-client/releases) ##
 ^ Click the link ^
