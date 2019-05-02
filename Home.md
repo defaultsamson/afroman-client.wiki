@@ -12,10 +12,7 @@ As of July 25th, 2016, there is now support for MP3 files using third party libr
 
 Compatible with Java 8+
 
-Versions 2016.10.5 and earlier are compatible with Java 6+
+(Versions 2016.10.5 and earlier are compatible with Java 6+)
 
 ## [Archives](https://www.dropbox.com/sh/hu3ty7bmtequw8i/AABDAX_C7dgRlxbggxa65cI-a?dl=0) ##
-The archives contain backups of all the available versions, including very old and non-functional versions. Feel free to try them out, but if you're just looking for the latest version, click on the Download link above.
-
-### How it works ###
-Download one of the 7z files from the [Archives](https://www.dropbox.com/sh/hu3ty7bmtequw8i/AABDAX_C7dgRlxbggxa65cI-a?dl=0). Files tagged with `-mp3` use a primitive [third party mp3 API](http://www.javazoom.net/mp3spi/mp3spi.html). Files tagged with `-wav` use the Java Sound API. Files tagged with `-o` are optimised with [ProGuard](http://proguard.sourceforge.net/). Files tagged with `-mapping` are the mappings produced during obfuscating from ProGuard.
+The archives contain backups of all the available versions, including very old and non-functional versions. Feel free to try them out, but if you're just looking for the latest version, click on the Download link above to find the recent downloads.
